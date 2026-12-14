@@ -2,6 +2,7 @@ from datetime import datetime
 
 import requests
 
+
 def generate_log(data):
     # STEP 1: Validate input
     # Hint: Check if data is a list
